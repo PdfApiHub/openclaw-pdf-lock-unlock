@@ -1,0 +1,18 @@
+{
+  "name": "pdf-lock-unlock",
+  "version": "1.0.0",
+  "description": "Lock and unlock PDF documents. Add AES-256/AES-128/RC4 encryption with granular permissions, unlock encrypted PDFs with multiple decryption engines, and inspect encryption status. Powered by PDFAPIHub.",
+  "type": "module",
+  "main": "index.ts",
+  "keywords": ["openclaw", "pdf-lock", "pdf-unlock", "pdf-encrypt", "pdf-decrypt", "password-protect", "pdf-security", "pdf-permissions", "pdfapihub", "clawhub", "ai-agent"],
+  "author": "PDFAPIHub <hello@pdfapihub.com>",
+  "license": "MIT",
+  "homepage": "https://pdfapihub.com",
+  "repository": { "type": "git", "url": "https://github.com/PdfApiHub/openclaw-pdf-lock-unlock" },
+  "openclaw": {
+    "extensions": ["./index.ts"],
+    "skills": ["./skills"],
+    "compat": { "pluginApi": ">=2026.3.24-beta.2", "minGatewayVersion": "2026.3.24-beta.2" },
+    "build": { "openclawVersion": "2026.3.24-beta.2", "pluginSdkVersion": "2026.3.24-beta.2" }
+  }
+}

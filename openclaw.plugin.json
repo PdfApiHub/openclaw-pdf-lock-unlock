@@ -1,0 +1,18 @@
+{
+  "id": "pdf-lock-unlock",
+  "name": "pdf-lock-unlock",
+  "displayName": "PDF Lock & Unlock",
+  "description": "Lock and unlock PDF documents. Add password protection with granular permissions, unlock encrypted PDFs, and inspect encryption status. Powered by PDFAPIHub.",
+  "version": "1.0.0",
+  "author": "PdfApiHub",
+  "homepage": "https://pdfapihub.com",
+  "extensions": ["./index.ts"],
+  "skills": ["./skills"],
+  "compat": { "pluginApi": ">=2026.3.24-beta.2", "minGatewayVersion": "2026.3.24-beta.2" },
+  "configSchema": {
+    "type": "object",
+    "properties": {
+      "apiKey": { "type": "string", "description": "PDFAPIHub API key. Get a free key at https://pdfapihub.com" }
+    }
+  }
+}
