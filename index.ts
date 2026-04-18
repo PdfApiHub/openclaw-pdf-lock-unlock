@@ -40,7 +40,7 @@ function getApiKey(config: Record<string, unknown>): string {
   const key = (config.apiKey as string) || "";
   if (!key) {
     throw new Error(
-      "PDFAPIHub API key not configured. Add your key in plugin config (plugins.entries.pdf-lock-unlock.env.PDFAPIHUB_API_KEY) or set apiKey in plugin config. Get a free key at https://pdfapihub.com"
+      "PDFAPIHub API key not configured. Add your key in plugin config (plugins.entries.pdf-lock-unlock in your openclaw.json: either as apiKey (string) or via env.PDFAPIHUB_API_KEY) or set apiKey in plugin config. Get a free key at https://pdfapihub.com"
     );
   }
   return key;
